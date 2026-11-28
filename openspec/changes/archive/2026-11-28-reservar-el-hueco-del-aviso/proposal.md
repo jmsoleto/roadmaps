@@ -1,3 +1,5 @@
+> **Descartado sin implementar (archivado el 2026-11-28).** Se quedó en propuesta: no se escribieron specs, diseño ni tareas, y el Topbar no cambió. El defecto que describe sigue vivo: un aviso o un error en la barra desplaza las acciones. Si se retoma, hay que abrir un change nuevo; este solo deja constancia de que se planteó.
+
 ## Why
 
 La barra se desplaza cuando habla. El error de importación y el aviso neutro se insertan entre las acciones y el indicador de guardado, así que los botones se mueven a la izquierda al aparecer un mensaje y vuelven al retirarse: un botón cambia de sitio bajo el cursor mientras se va a pulsar.
